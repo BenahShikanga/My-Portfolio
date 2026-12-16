@@ -20,4 +20,6 @@ A collection of data analysis projects.
   product performance, sales-rep performance) with SQL joins, CTEs, and window functions.
 - [Sales Performance Dashboard (Excel)](excel-sales-dashboard/) — Formula-driven (no hardcoded results) Excel
   dashboard with KPI cards, a year filter, and native charts covering revenue, customers, products, and sales reps.
+- [Sales Performance Dashboard (Power BI)](powerbi-sales-dashboard/) — Final exam project: a Power BI dashboard on a
+  star-schema model, covering revenue, products, customers, and marketing campaigns across Norway, Sweden, and Denmark.
 - Real Estate Price Prediction — data cleaning in a machine learning and data science project.
