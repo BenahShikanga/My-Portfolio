@@ -32,7 +32,6 @@ Main cleaning steps:
 - Standardized channel names, date formats, and decimal separators
 - Removed duplicate IDs and rows missing a price or customer
 - Corrected country codes using the customer's city
-- Set missing unit costs to 0, which slightly overstates gross profit
 
 ## Key figures, 2023–2024
 
